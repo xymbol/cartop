@@ -1,0 +1,4 @@
+/target
+# Recorded drives and logs
+*.jsonl
+*.log

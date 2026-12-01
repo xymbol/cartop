@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Cartop
+Comment=Car monitor for the terminal
+Exec=xdg-terminal-exec --app-id=TUI.tile -e cartop
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;

@@ -1,0 +1,12 @@
+[package]
+name = "cartop"
+version = "0.1.0"
+edition = "2024"
+description = "A btop-style car monitor for the terminal, fed by carscreen's events socket"
+license = "MIT"
+repository = "https://github.com/xymbol/cartop"
+
+[dependencies]
+anyhow = "1.0.105"
+ratatui = "0.30.2"
+serde_json = "1.0.154"
